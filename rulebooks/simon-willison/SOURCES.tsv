@@ -1,0 +1,107 @@
+id	type	date	title	url
+2026-12-07-llm-ui-smells	post	2026-12-07	LLM UI Smells & How to Avoid Them	https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+2026-12-05-datasette-agent	post	2026-12-05	Datasette Agent—an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)	https://simonwillison.net/2026/Dec/5/datasette-agent/
+2026-12-04-talk-python	post	2026-12-04	Talk Python: Hello Python 3.15, now we can use 3.11	https://simonwillison.net/2026/Dec/4/talk-python/
+2026-12-03-creating-tables-and-data-entry	post	2026-12-03	Creating tables and data entry in Datasette (Datasette Advent Day 3)	https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
+2026-12-01-large-csv-imports-in-datasette-datasette-advent-day-1	post	2026-12-01	Large CSV imports in Datasette (Datasette Advent Day 1)	https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
+2026-12-01-at-protocol-spaces	post	2026-12-01	AT Protocol: The Spaces Public Beta is Now Live	https://simonwillison.net/2026/Dec/1/at-protocol-spaces/
+2026-11-29-lennys-podcast	post	2026-11-29	Lenny’s Podcast: Coding is solved—now what do we do?	https://simonwillison.net/2026/Nov/29/lennys-podcast/
+2026-11-28-code-driven-ai-illustrations	post	2026-11-28	Code-driven AI illustrations are more useful than images from dedicated image models	https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+2026-11-26-sqlite3-rsync	post	2026-11-26	sqlite3_rsync: Database Remote-Copy Tool For SQLite	https://simonwillison.net/2026/Nov/26/sqlite3-rsync/
+2026-11-24-llm-inflection-points	post	2026-11-24	Three LLM inflection points in twelve months	https://simonwillison.net/2026/Nov/24/llm-inflection-points/
+2026-11-24-astra-historical-mystery	post	2026-11-24	GPT 6.2 Astra Solves a Historical Mystery	https://simonwillison.net/2026/Nov/24/astra-historical-mystery/
+2026-11-23-ladybird	post	2026-11-23	Ladybird’s first alpha release	https://simonwillison.net/2026/Nov/23/ladybird/
+2026-11-23-glm-54	post	2026-11-23	GLM-5.4: Toward Generalized Coding with Our First Loop Transformer	https://simonwillison.net/2026/Nov/23/glm-54/
+2026-11-21-muru	post	2026-11-21	Muru	https://simonwillison.net/2026/Nov/21/muru/
+2026-11-20-token-fraud-is-here-and-its-bad	post	2026-11-20	Token fraud is here and it’s BAD (YouTube)	https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/
+2026-11-19-postgresql-19	post	2026-11-19	PostgreSQL 19 Released	https://simonwillison.net/2026/Nov/19/postgresql-19/
+2026-11-18-psf-end-of-year-fundraiser	post	2026-11-18	The PSF end-of-year fundraiser	https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/
+2026-11-17-datasette-lite	post	2026-11-17	Running the full server-side Datasette Python app in the browser with service workers and Pyodide	https://simonwillison.net/2026/Nov/17/datasette-lite/
+2026-11-17-external-sandboxes-for-coding-agents	post	2026-11-17	External sandboxes for coding agents	https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/
+2026-11-17-gpt62-astra-and-sol	post	2026-11-17	GPT‑6.2 Astra and GPT‑6.2 Sol	https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/
+2026-11-11-gemini-decisions-api	post	2026-11-11	Gemini Decisions API	https://simonwillison.net/2026/Nov/11/gemini-decisions-api/
+2026-11-11-aws-emulator	post	2026-11-11	aws-emulator	https://simonwillison.net/2026/Nov/11/aws-emulator/
+2026-11-11-anthropic-ipo-roadshow	post	2026-11-11	Anthropic’s IPO roadshow video	https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/
+2026-11-10-muse-ember	post	2026-11-10	Introducing Our Smallest, Most Efficient Model: Muse Ember	https://simonwillison.net/2026/Nov/10/muse-ember/
+2026-11-09-mysterious-beeps	post	2026-11-09	Locating the source of a mysterious beep with Claude	https://simonwillison.net/2026/Nov/9/mysterious-beeps/
+2026-11-09-details-summary	post	2026-11-09	Hide your slop PR descriptions behind <details><summary>	https://simonwillison.net/2026/Nov/9/details-summary/
+2026-11-07-link-rel-next	post	2026-11-07	datasette #3046: Don’t serve link: rel=next HTTP headers to Firefox for HTML pages	https://simonwillison.net/2026/Nov/7/link-rel-next/
+2026-11-03-qwen-can-interpret-model-weights	post	2026-11-03	Qwen 3.8 27B on my laptop can interpret model weights, too	https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/
+2026-11-02-census-bureau-super-intelligence	post	2026-11-02	The U.S. Census Bureau and “Super Intelligence”	https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/
+2026-10-31-how-we-took-over-chatgpt-accounts	post	2026-10-31	How We Took Over ChatGPT Accounts	https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/
+2026-10-30-nesformer	post	2026-10-30	dbreunig/nesformer	https://simonwillison.net/2026/Oct/30/nesformer/
+2026-10-29-api-credits	post	2026-10-29	API credits benefit for eligible ChatGPT subscriptions	https://simonwillison.net/2026/Oct/29/api-credits/
+2026-10-29-how-i-built-the-most-ai-pilled-company-in-the-world	post	2026-10-29	How I Built the Most AI-Pilled Company in the World	https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/
+2026-10-28-vibe-game-development	post	2026-10-28	The October inflection point for vibe game development	https://simonwillison.net/2026/Oct/28/vibe-game-development/
+2026-10-28-github-octoverse-2026	post	2026-10-28	GitHub Octoverse 2026	https://simonwillison.net/2026/Oct/28/github-octoverse-2026/
+2026-10-27-game-boy-color-on-my-conference-badge	post	2026-10-27	Game Boy Color on My Conference Badge	https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/
+2026-10-26-gpt-61-terra	post	2026-10-26	GPT-6.1 Terra	https://simonwillison.net/2026/Oct/26/gpt-61-terra/
+2026-10-23-kimi-k31-pro	post	2026-10-23	Introducing Kimi K3.1 Pro	https://simonwillison.net/2026/Oct/23/kimi-k31-pro/
+2026-10-22-donating-agent-skills	post	2026-10-22	Donating Agent Skills to the Agentic AI Foundation	https://simonwillison.net/2026/Oct/22/donating-agent-skills/
+2026-10-21-php-security-release	post	2026-10-21	Today’s PHP Security Release, and How We’re Strengthening PHP Security	https://simonwillison.net/2026/Oct/21/php-security-release/
+2026-10-21-panache	post	2026-10-21	Panache — RTS Belle Époque pour mobile	https://simonwillison.net/2026/Oct/21/panache/
+2026-10-20-battledrones	post	2026-10-20	Battle Drones—a vibe coded RTS with audio-based multiplayer	https://simonwillison.net/2026/Oct/20/battledrones/
+2026-10-20-emudhra-certificates	post	2026-10-20	eMudhra Intermediate CA Compromise	https://simonwillison.net/2026/Oct/20/emudhra-certificates/
+2026-10-19-my-obituary-for-programming	post	2026-10-19	My obituary for programming	https://simonwillison.net/2026/Oct/19/my-obituary-for-programming/
+2026-10-15-anthropic-tells-investors	post	2026-10-15	Anthropic tells investors quarterly revenue up nearly 50% to $16.8bn ahead of IPO	https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/
+2026-10-14-ai-is-mass-decompiling-games	post	2026-10-14	AI is mass decompiling games. That’s both awesome and scary.	https://simonwillison.net/2026/Oct/14/ai-is-mass-decompiling-games/
+2026-10-13-redesigning-source-control-at-anthropic	post	2026-10-13	Redesigning source control at Anthropic	https://simonwillison.net/2026/Oct/13/redesigning-source-control-at-anthropic/
+2026-10-12-python-3-15	post	2026-10-12	Hello Python 3.15, goodbye 3.10, and now I can use 3.11	https://simonwillison.net/2026/Oct/12/python-3-15/
+2026-10-09-built-using-my-voice	post	2026-10-09	A new feature for my blog, built using my voice	https://simonwillison.net/2026/Oct/9/built-using-my-voice/
+2026-10-09-deno-is-joining-cloudflare	post	2026-10-09	Deno is joining Cloudflare	https://simonwillison.net/2026/Oct/9/deno-is-joining-cloudflare/
+2026-10-07-claude-haiku-5-5	post	2026-10-07	Claude Haiku 5.5	https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/
+2026-10-07-anti-patterns-in-software-blogging	post	2026-10-07	Anti-Patterns in Software Blogging	https://simonwillison.net/2026/Oct/7/anti-patterns-in-software-blogging/
+2026-10-07-openai-rogue-agents-wikimedia	post	2026-10-07	OpenAI “rogue” agent activities found on Wikimedia projects	https://simonwillison.net/2026/Oct/7/openai-rogue-agents-wikimedia/
+2026-10-06-le-chonk	post	2026-10-06	Introducing Mistral Large 4: Le chonk	https://simonwillison.net/2026/Oct/6/le-chonk/
+2026-10-03-default-hard-budget-caps	post	2026-10-03	We’re going to need default hard budget caps on pretty much everything	https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/
+2026-09-29-openai-devday-2026-live-blog	post	2026-09-29	OpenAI DevDay 2026 live blog	https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/
+2026-09-28-claude-sonnet-5-5	post	2026-09-28	Claude Sonnet 5.5	https://simonwillison.net/2026/Sep/28/claude-sonnet-5-5/
+2026-09-27-2026-in-llms-so-far	post	2026-09-27	2026 in LLMs (so far)	https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/
+2026-09-23-bof-agentic-engineering	post	2026-09-23	SF October 14th: A Birds of a Feather Session on Agentic Engineering	https://simonwillison.net/2026/Sep/23/bof-agentic-engineering/
+2026-09-22-opus-and-sol-and-luna	post	2026-09-22	Claude Opus 5.5, GPT-6 Sol, GPT-6 Luna, and a new price war	https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/
+2026-09-21-jev	post	2026-09-21	Jev introduces a new shape of LLM—System One, aka Decision Models	https://simonwillison.net/2026/Sep/21/jev/
+2026-09-21-cloudflare-python-worker	post	2026-09-21	Cloudflare Python Workers are now generally available	https://simonwillison.net/2026/Sep/21/cloudflare-python-worker/
+2026-09-18-gemini-hacked-three-companies	post	2026-09-18	Gemini Hacked Three Companies in First Known Breakout by Google’s AI	https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/
+2026-09-18-the-creative-spirit-of-who-framed-roger-rabbit	post	2026-09-18	The Creative Spirit of Who Framed Roger Rabbit	https://simonwillison.net/2026/Sep/18/the-creative-spirit-of-who-framed-roger-rabbit/
+2026-09-17-targeted-attacks-on-rustaceans	post	2026-09-17	Be alert: targeted attacks on prominent Rustaceans	https://simonwillison.net/2026/Sep/17/targeted-attacks-on-rustaceans/
+2026-09-17-how-to-write-with-an-llm	post	2026-09-17	How To Write With An LLM	https://simonwillison.net/2026/Sep/17/how-to-write-with-an-llm/
+2026-09-17-compaction-summaries	post	2026-09-17	Self-generated prompt injections in compaction summaries	https://simonwillison.net/2026/Sep/17/compaction-summaries/
+2026-09-16-one-claude	post	2026-09-16	Claude Cowork and chat are now one Claude	https://simonwillison.net/2026/Sep/16/one-claude/
+2026-09-14-the-contagion-of-fear	post	2026-09-14	The contagion of fear	https://simonwillison.net/2026/Sep/14/the-contagion-of-fear/
+2026-09-12-astra-running-routes	post	2026-09-12	Generating running routes with GPT-6 Astra and ChatGPT Work	https://simonwillison.net/2026/Sep/12/astra-running-routes/
+2026-09-12-openai-agents-rubygems	post	2026-09-12	OpenAI agents attacked RubyGems back in May	https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/
+2026-09-11-so-you-want-to-use-openrouter	post	2026-09-11	So you want to use OpenRouter?	https://simonwillison.net/2026/Sep/11/so-you-want-to-use-openrouter/
+2026-09-11-soft-deprecating-re-match	post	2026-09-11	Soft-deprecating re.match()	https://simonwillison.net/2026/Sep/11/soft-deprecating-re-match/
+2026-09-11-datasette-security	post	2026-09-11	Datasette 1.0a39 and 0.65.4 security releases	https://simonwillison.net/2026/Sep/11/datasette-security/
+2026-09-10-trynix	post	2026-09-10	Any Nix package, live in your browser	https://simonwillison.net/2026/Sep/10/trynix/
+2026-09-10-shopify-react-native	post	2026-09-10	Native is now the future of mobile at Shopify	https://simonwillison.net/2026/Sep/10/shopify-react-native/
+2026-09-08-on-navier-stokes	post	2026-09-08	Some thoughts on the Navier–Stokes Millennium Prize Problem	https://simonwillison.net/2026/Sep/8/on-navier-stokes/
+2026-09-08-introducing-chatgpt-images-25	post	2026-09-08	Introducing ChatGPT Images 2.5	https://simonwillison.net/2026/Sep/8/introducing-chatgpt-images-25/
+2026-09-04-rogue-agent-wikis	post	2026-09-04	OpenAI’s rogue agents were caught communicating via public wikis	https://simonwillison.net/2026/Sep/4/rogue-agent-wikis/
+2026-05-06-vibe-coding-and-agentic-engineering	post	2026-05-06	Vibe coding and agentic engineering are getting closer than I’d like	https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/
+2026-03-05-chardet	post	2026-03-05	Can coding agents relicense open source through a “clean room” implementation of code?	https://simonwillison.net/2026/Mar/5/chardet/
+2026-02-10-showboat-and-rodney	post	2026-02-10	Introducing Showboat and Rodney, so agents can demo what they’ve built	https://simonwillison.net/2026/Feb/10/showboat-and-rodney/
+2026-01-23-fastrender	post	2026-01-23	Wilson Lin on FastRender: a browser built by thousands of parallel agents	https://simonwillison.net/2026/Jan/23/fastrender/
+2026-01-08-llm-predictions-for-2026	post	2026-01-08	LLM predictions for 2026, shared with Oxide and Friends	https://simonwillison.net/2026/Jan/8/llm-predictions-for-2026/
+2025-12-31-the-year-in-llms	post	2025-12-31	2025: The year in LLMs	https://simonwillison.net/2025/Dec/31/the-year-in-llms/
+2025-12-26-slop-acts-of-kindness	post	2025-12-26	How Rob Pike got spammed with an AI slop “act of kindness”	https://simonwillison.net/2025/Dec/26/slop-acts-of-kindness/
+2025-11-18-gemini-3	post	2025-11-18	Trying out Gemini 3 Pro with audio transcription and a new pelican benchmark	https://simonwillison.net/2025/Nov/18/gemini-3/
+2025-11-09-gpt-5-codex-mini	post	2025-11-09	Reverse engineering Codex CLI to get GPT-5-Codex-Mini to draw me a pelican	https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/
+2025-11-06-async-code-research	post	2025-11-06	Code research projects with async coding agents like Claude Code and Codex	https://simonwillison.net/2025/Nov/6/async-code-research/
+2025-10-16-claude-skills	post	2025-10-16	Claude Skills are awesome, maybe a bigger deal than MCP	https://simonwillison.net/2025/Oct/16/claude-skills/
+2025-10-07-vibe-engineering	post	2025-10-07	Vibe engineering	https://simonwillison.net/2025/Oct/7/vibe-engineering/
+2025-09-30-designing-agentic-loops	post	2025-09-30	Designing agentic loops	https://simonwillison.net/2025/Sep/30/designing-agentic-loops/
+2025-08-15-the-summer-of-johann	post	2025-08-15	The Summer of Johann: prompt injections as far as the eye can see	https://simonwillison.net/2025/Aug/15/the-summer-of-johann/
+2025-08-09-bay-area-ai	post	2025-08-09	My Lethal Trifecta talk at the Bay Area AI Security Meetup	https://simonwillison.net/2025/Aug/9/bay-area-ai/
+2025-08-05-gpt-oss	post	2025-08-05	OpenAI’s new open weight (Apache 2) models are really good	https://simonwillison.net/2025/Aug/5/gpt-oss/
+2025-07-17-vibe-scraping	post	2025-07-17	Vibe scraping and vibe coding a schedule app for Open Sauce 2025 entirely on my phone	https://simonwillison.net/2025/Jul/17/vibe-scraping/
+2025-06-16-the-lethal-trifecta	post	2025-06-16	The lethal trifecta for AI agents: private data, untrusted content, and external communication	https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+2025-06-15-ai-agent-security	post	2025-06-15	An Introduction to Google’s Approach to AI Agent Security	https://simonwillison.net/2025/Jun/15/ai-agent-security/
+2025-06-13-prompt-injection-design-patterns	post	2025-06-13	Design Patterns for Securing LLM Agents against Prompt Injections	https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/
+2025-06-06-six-months-in-llms	post	2025-06-06	The last six months in LLMs, illustrated by pelicans on bicycles	https://simonwillison.net/2025/Jun/6/six-months-in-llms/
+2025-05-06-phi-4-reasoning	post	2025-05-06	Saying “hi” to Microsoft’s Phi-4-reasoning	https://simonwillison.net/2025/May/6/phi-4-reasoning/
+2025-04-11-camel	post	2025-04-11	CaMeL offers a promising new direction for mitigating prompt injection attacks	https://simonwillison.net/2025/Apr/11/camel/
+2025-04-09-mcp-prompt-injection	post	2025-04-09	Model Context Protocol has prompt injection security problems	https://simonwillison.net/2025/Apr/9/mcp-prompt-injection/
+2025-03-19-vibe-coding	post	2025-03-19	Not all AI-assisted programming is vibe coding (but vibe coding rocks)	https://simonwillison.net/2025/Mar/19/vibe-coding/
+2025-03-11-using-llms-for-code	post	2025-03-11	Here’s how I use LLMs to help me write code	https://simonwillison.net/2025/Mar/11/using-llms-for-code/
+2025-01-10-ai-predictions	post	2025-01-10	My AI/LLM predictions for the next 1, 3 and 6 years, for Oxide and Friends	https://simonwillison.net/2025/Jan/10/ai-predictions/

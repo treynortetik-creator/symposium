@@ -1,0 +1,20 @@
+{
+  "_doc": "Seat registry for the persona council. One seat = one rulebook, never merged. heading_regex runs per line of RULES.md and captures the raw rule id; cite_format turns it into the id seats must cite (numeric-only rulebooks get a prefix so [7] is never ambiguous). default_model is used only with --models mix: sonnet | codex (OpenAI Codex CLI; falls back to sonnet if missing). Paths are relative to the repo root.",
+  "seats": [
+    {"slug": "paul-graham", "name": "Paul Graham", "seat": "CEO / strategy", "rulebook": "rulebooks/paul-graham/RULES.md", "heading_regex": "^###\\s+(\\d+)\\.", "cite_format": "PG-{id}", "default_model": "codex"},
+    {"slug": "jason-fried", "name": "Jason Fried", "seat": "COO / company shape", "rulebook": "rulebooks/jason-fried/RULES.md", "heading_regex": "^###\\s+(JF-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "aswath-damodaran", "name": "Aswath Damodaran", "seat": "CFO", "rulebook": "rulebooks/aswath-damodaran/RULES.md", "heading_regex": "^###\\s+(AD-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "shreyas-doshi", "name": "Shreyas Doshi", "seat": "CPO / product judgment", "rulebook": "rulebooks/shreyas-doshi/RULES.md", "heading_regex": "^###\\s+(SD-\\d+)\\.", "cite_format": "{id}", "default_model": "codex"},
+    {"slug": "dhh", "name": "DHH", "seat": "CTO bench / simplicity", "rulebook": "rulebooks/dhh/RULES.md", "heading_regex": "^###\\s+(DHH-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "theo-browne", "name": "Theo Browne", "seat": "CTO bench / agents at volume", "rulebook": "rulebooks/theo-browne/RULES.md", "heading_regex": "^###\\s+(TB-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "matt-pocock", "name": "Matt Pocock", "seat": "CTO bench / AI-coding workflow", "rulebook": "rulebooks/matt-pocock/RULES.md", "heading_regex": "^###\\s+([A-Z]\\d+)\\.", "cite_format": "MP-{id}", "default_model": "codex"},
+    {"slug": "lauren-tan", "name": "Lauren Tan", "seat": "CTO bench / verification and fleet", "rulebook": "rulebooks/lauren-tan/RULES.md", "heading_regex": "^###\\s+([A-Z]\\d+)\\.", "cite_format": "LT-{id}", "default_model": "sonnet"},
+    {"slug": "simon-willison", "name": "Simon Willison", "seat": "CTO bench / skeptical engineering", "rulebook": "rulebooks/simon-willison/RULES.md", "heading_regex": "^###\\s+(SW-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "daniel-miessler", "name": "Daniel Miessler", "seat": "CISO", "rulebook": "rulebooks/daniel-miessler/RULES.md", "heading_regex": "^###\\s+(DM-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "hamel-husain", "name": "Hamel Husain", "seat": "Chief AI / evals", "rulebook": "rulebooks/hamel-husain/RULES.md", "heading_regex": "^###\\s+(HH-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "ethan-mollick", "name": "Ethan Mollick", "seat": "Chief AI / adoption", "rulebook": "rulebooks/ethan-mollick/RULES.md", "heading_regex": "^###\\s+(EM-\\d+)\\.", "cite_format": "{id}", "default_model": "codex"},
+    {"slug": "greg-isenberg", "name": "Greg Isenberg", "seat": "CMO / distribution", "rulebook": "rulebooks/greg-isenberg/RULES.md", "heading_regex": "^###\\s+(GI-\\d+)\\.", "cite_format": "{id}", "default_model": "sonnet"},
+    {"slug": "alex-hormozi", "name": "Alex Hormozi", "seat": "CMO / offers and focus", "rulebook": "rulebooks/alex-hormozi/RULES.md", "heading_regex": "^###\\s+(\\d+)\\.", "cite_format": "AH-{id}", "default_model": "sonnet"},
+    {"slug": "nick-saraev", "name": "Nick Saraev", "seat": "CMO / selling AI services", "rulebook": "rulebooks/nick-saraev/RULES.md", "heading_regex": "^###\\s+([A-Z]\\d+)\\.", "cite_format": "NS-{id}", "default_model": "codex"}
+  ]
+}

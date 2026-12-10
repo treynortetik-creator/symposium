@@ -1,0 +1,21 @@
+# persona council status, started 2026-12-10 11:23:55 MST
+models=claude via=cli seats=15 concurrency=4 timeout=600s
+framer sonnet OK 4s
+r1 paul-graham        sonnet  OK 1try 12s 409w
+r1 jason-fried        sonnet  OK 1try 15s 457w
+r1 aswath-damodaran   sonnet  OK 1try 16s 476w
+r1 shreyas-doshi      sonnet  OK 1try 14s 436w
+r1 dhh                sonnet  OK 1try 13s 426w
+r1 theo-browne        sonnet  OK 1try 12s 400w
+r1 matt-pocock        sonnet  OK 1try 14s 417w
+r1 lauren-tan         sonnet  OK 1try 15s 406w
+r1 simon-willison     sonnet  OK 1try 14s 452w
+r1 daniel-miessler    sonnet  OK 1try 13s 459w
+r1 hamel-husain       sonnet  OK 1try 14s 423w
+r1 ethan-mollick      sonnet  OK 1try 13s 453w
+r1 greg-isenberg      sonnet  OK 1try 12s 441w
+r1 alex-hormozi       sonnet  OK 1try 14s 418w
+r1 nick-saraev        sonnet  OK 1try 14s 438w
+devil sonnet OK 18s
+chair opus OK 36s
+wall time 114s

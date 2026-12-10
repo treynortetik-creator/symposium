@@ -1,0 +1,495 @@
+{
+  "seats": {
+    "alex-hormozi": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "AH-1",
+        "AH-25",
+        "AH-3",
+        "AH-38",
+        "AH-39",
+        "AH-6"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 5,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Decide which prize you want first; if it's income, give away the code and sell the implementation, and treat publishing as the one irreversible step that deserves deliberation.",
+        "confidence": "medium",
+        "rules": [
+          "AH-6",
+          "AH-25",
+          "AH-3",
+          "AH-1",
+          "AH-39",
+          "AH-38"
+        ]
+      },
+      "flagged": false
+    },
+    "aswath-damodaran": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "AD-01",
+        "AD-02",
+        "AD-03",
+        "AD-26",
+        "AD-28",
+        "AD-31",
+        "AD-32",
+        "AD-33"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 2,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [
+        {
+          "line": 3,
+          "quote": "portfolio piece that lands a job,",
+          "kind": "loose"
+        }
+      ],
+      "struck_lines": [
+        3
+      ],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Decide the license by first stating how the project is meant to pay off (income, reputation, longevity) and computing whether closed-source protection is actually worth the revenue it would need, while capping maintenance scope.",
+        "confidence": "medium",
+        "rules": [
+          "AD-01",
+          "AD-02",
+          "AD-03",
+          "AD-26",
+          "AD-31",
+          "AD-33",
+          "AD-32"
+        ]
+      },
+      "flagged": true
+    },
+    "daniel-miessler": {
+      "rulebook_rules": 44,
+      "cited_ok": [
+        "DM-01",
+        "DM-02",
+        "DM-23",
+        "DM-33",
+        "DM-40",
+        "DM-41"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 5,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Write down what the release is for and confirm you understand the code and what live infrastructure it exposes before open-sourcing; the rulebook is silent on licensing and income.",
+        "confidence": "low",
+        "rules": [
+          "DM-23",
+          "DM-33",
+          "DM-40",
+          "DM-01",
+          "DM-02",
+          "DM-41"
+        ]
+      },
+      "flagged": false
+    },
+    "dhh": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "DHH-28",
+        "DHH-33",
+        "DHH-39",
+        "DHH-40",
+        "DHH-41",
+        "DHH-44"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 4,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Open the source unless the code itself is the paid product, since code is no moat, and keep income tied to a direct customer relationship while freely saying no to contributors.",
+        "confidence": "medium",
+        "rules": [
+          "DHH-41",
+          "DHH-40",
+          "DHH-39",
+          "DHH-28",
+          "DHH-44",
+          "DHH-33"
+        ]
+      },
+      "flagged": false
+    },
+    "ethan-mollick": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "EM-05",
+        "EM-11",
+        "EM-26",
+        "EM-29",
+        "EM-32"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 5,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Open-source only if the developer can own the ongoing maintenance loop and the project's real value lies in their taste rather than the code itself; otherwise keep it closed or hybrid.",
+        "confidence": "low",
+        "rules": [
+          "EM-26",
+          "EM-05",
+          "EM-11",
+          "EM-32",
+          "EM-29"
+        ]
+      },
+      "flagged": false
+    },
+    "greg-isenberg": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "GI-01",
+        "GI-10",
+        "GI-23",
+        "GI-24",
+        "GI-27",
+        "GI-28"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 7,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Open source the code as distribution only if there is a paid hosted, agent or support layer to sell on top, and keep any proprietary data or context closed.",
+        "confidence": "medium",
+        "rules": [
+          "GI-24",
+          "GI-01",
+          "GI-10",
+          "GI-23",
+          "GI-28",
+          "GI-27"
+        ]
+      },
+      "flagged": false
+    },
+    "hamel-husain": {
+      "rulebook_rules": 44,
+      "cited_ok": [
+        "HH-01",
+        "HH-26",
+        "HH-30",
+        "HH-42",
+        "HH-44"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 0,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Decide by the concrete outcome the developer wants (income, visibility, relationships) rather than activity metrics, and open the code if their real edge is judgment and taste rather than the code itself.",
+        "confidence": "low",
+        "rules": [
+          "HH-44",
+          "HH-30",
+          "HH-26",
+          "HH-01",
+          "HH-42"
+        ]
+      },
+      "flagged": false
+    },
+    "jason-fried": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "JF-01",
+        "JF-07",
+        "JF-14",
+        "JF-16",
+        "JF-23",
+        "JF-44"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 4,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Decide by who carries the post-release maintenance load and whether real paying customers exist, not by guarding the code, since the code is no longer the moat.",
+        "confidence": "low",
+        "rules": [
+          "JF-23",
+          "JF-07",
+          "JF-14",
+          "JF-44",
+          "JF-16",
+          "JF-01"
+        ]
+      },
+      "flagged": false
+    },
+    "lauren-tan": {
+      "rulebook_rules": 39,
+      "cited_ok": [
+        "LT-A1",
+        "LT-F4",
+        "LT-R2",
+        "LT-S6",
+        "LT-T3",
+        "LT-V4"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 3,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Treat release as an irreversible outward-facing gate: open-source only what you're willing to maintain and see forked, and keep the rest closed or share it as ideas.",
+        "confidence": "low",
+        "rules": [
+          "LT-F4",
+          "LT-R2",
+          "LT-S6",
+          "LT-A1",
+          "LT-V4",
+          "LT-T3"
+        ]
+      },
+      "flagged": false
+    },
+    "matt-pocock": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "MP-C4",
+        "MP-F3",
+        "MP-P3",
+        "MP-R5",
+        "MP-V1"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 3,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "State the goal first, treat a full public release as a one-way door reached through reversible partial steps, and budget for triaging untrusted outside issues.",
+        "confidence": "low",
+        "rules": [
+          "MP-R5",
+          "MP-C4",
+          "MP-P3",
+          "MP-F3",
+          "MP-V1"
+        ]
+      },
+      "flagged": false
+    },
+    "nick-saraev": {
+      "rulebook_rules": 39,
+      "cited_ok": [
+        "NS-B1",
+        "NS-L1",
+        "NS-O1",
+        "NS-S3",
+        "NS-S4",
+        "NS-V1"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 5,
+      "loose_quotes_ok": 1,
+      "fabricated_quotes": [
+        {
+          "line": 14,
+          "quote": "source-available (fair-code), not OSI open source",
+          "kind": "loose"
+        }
+      ],
+      "struck_lines": [
+        14
+      ],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Open-source only what builds credibility or leads for a paid offer, and keep closed the reusable core that is the actual source of margin.",
+        "confidence": "low",
+        "rules": [
+          "NS-V1",
+          "NS-S4",
+          "NS-L1",
+          "NS-S3",
+          "NS-O1",
+          "NS-B1"
+        ]
+      },
+      "flagged": true
+    },
+    "paul-graham": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "PG-10",
+        "PG-12",
+        "PG-14",
+        "PG-20",
+        "PG-36",
+        "PG-7",
+        "PG-8",
+        "PG-9"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 3,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Choose whichever release mode gets real users talking to you fastest, and keep closed only the part that carries income if ramen profitability is the goal.",
+        "confidence": "low",
+        "rules": [
+          "PG-9",
+          "PG-10",
+          "PG-14",
+          "PG-8",
+          "PG-7",
+          "PG-20",
+          "PG-36",
+          "PG-12"
+        ]
+      },
+      "flagged": false
+    },
+    "shreyas-doshi": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "SD-01",
+        "SD-03",
+        "SD-06",
+        "SD-19",
+        "SD-20",
+        "SD-44"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 6,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Decide the primary goal (adoption, income, reputation or learning) first, and open-source only if it serves that goal better than any other use of the developer's limited hours.",
+        "confidence": "medium",
+        "rules": [
+          "SD-01",
+          "SD-20",
+          "SD-03",
+          "SD-44",
+          "SD-06",
+          "SD-19"
+        ]
+      },
+      "flagged": false
+    },
+    "simon-willison": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "SW-09",
+        "SW-15",
+        "SW-25",
+        "SW-26",
+        "SW-28",
+        "SW-45"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 4,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Open-source only once the project has real use and code the developer can explain and maintain, treating visibility as the payoff and accountability plus maintainer security as the cost.",
+        "confidence": "medium",
+        "rules": [
+          "SW-45",
+          "SW-25",
+          "SW-26",
+          "SW-09",
+          "SW-28",
+          "SW-15"
+        ]
+      },
+      "flagged": false
+    },
+    "theo-browne": {
+      "rulebook_rules": 45,
+      "cited_ok": [
+        "TB-36",
+        "TB-37",
+        "TB-38",
+        "TB-39",
+        "TB-40",
+        "TB-42"
+      ],
+      "fabricated_ids": [],
+      "footer_fabricated_ids": [],
+      "quotes_ok": 4,
+      "loose_quotes_ok": 0,
+      "fabricated_quotes": [],
+      "struck_lines": [],
+      "footer": {
+        "position": "CONDITIONAL",
+        "recommendation": "Default to open source if the repo is scrubbed of secrets and the developer can ruthlessly close issues; the rulebook is silent on licensing and income.",
+        "confidence": "low",
+        "rules": [
+          "TB-37",
+          "TB-42",
+          "TB-36",
+          "TB-39",
+          "TB-38"
+        ]
+      },
+      "flagged": false
+    }
+  },
+  "totals": {
+    "seats_checked": 15,
+    "seats_flagged": 2,
+    "ids_ok": 91,
+    "fabricated_ids": 0,
+    "quotes_ok": 60,
+    "fabricated_quotes": 2,
+    "fabricated_marked_quotes": 0,
+    "fabricated_loose_quotes": 2
+  }
+}

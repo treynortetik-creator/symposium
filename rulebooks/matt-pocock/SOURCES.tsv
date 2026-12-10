@@ -1,0 +1,110 @@
+id	type	date	title	url
+https://ai.engineer/talks/-QFHIoCo-Ko-ai-coding-workflow	talk	2026-04-24	Full Walkthrough: Workflow for AI Coding (AI Engineer Europe 2026)	https://ai.engineer/talks/-QFHIoCo-Ko-ai-coding-workflow
+https://ai.engineer/talks/UNzCG3lw6O0-building-great-agent-skills	talk	2026-06-29	Building Great Agent Skills: The Missing Manual (AI Engineer World's Fair 2026)	https://ai.engineer/talks/UNzCG3lw6O0-building-great-agent-skills
+https://podcasts.apple.com/us/podcast/ai-skills-with-matt-pocock/id1769051199?i=1000790345154	podcast	2026-09-17	AI Skills with Matt Pocock (The Pragmatic Engineer)	https://podcasts.apple.com/us/podcast/ai-skills-with-matt-pocock/id1769051199?i=1000790345154
+https://www.buzzsprout.com/978640/episodes/19580032-agent-skills-with-matt-pocock	podcast	2026-07-31	Agent Skills - with Matt Pocock (Unhandled Exception)	https://www.buzzsprout.com/978640/episodes/19580032-agent-skills-with-matt-pocock
+https://ai.engineer/talks/v4F1gFy-hqg-software-fundamentals-for-ai-coding	talk	2026-04-23	Software Fundamentals Matter More Than Ever (AI Engineer Europe 2026)	https://ai.engineer/talks/v4F1gFy-hqg-software-fundamentals-for-ai-coding
+https://ai.engineer/talks/LlgiOCmFG_w-fixing-pr-bottleneck	talk		Fixing the PR Bottleneck (AI Engineer Code 2025)	https://ai.engineer/talks/LlgiOCmFG_w-fixing-pr-bottleneck
+https://www.youtube.com/watch?v=mU8WKII1gpk	podcast	2026-11-20	How to Actually Code with AI (ft. Matt Pocock) - NetworkChuck	https://www.youtube.com/watch?v=mU8WKII1gpk
+https://www.youtube.com/watch?v=nQwJVHCtDDY	podcast	2026-06-18	Matt Pocock's Agentic Engineering Workflow - David Ondrej	https://www.youtube.com/watch?v=nQwJVHCtDDY
+https://www.youtube.com/watch?v=Z8lf5oWKfj0	podcast	2026-10-16	Matt Pocock: The Most Valuable Skill to Learn in the Age of AI - Nate Herk	https://www.youtube.com/watch?v=Z8lf5oWKfj0
+https://www.youtube.com/watch?v=Jijr_peax0g	podcast	2026-11-13	Why Software Fundamentals Still Matter - Matt Pocock (GitNation Tech Leadership)	https://www.youtube.com/watch?v=Jijr_peax0g
+M6mYodf0dJM	youtube		mattpocock/skills: A complete AI Coding workflow, end-to-end	https://www.youtube.com/watch?v=M6mYodf0dJM
+jVBlkOF8sHk	youtube		Watch me ship a 21,000-line feature with mattpocock/skills	https://www.youtube.com/watch?v=jVBlkOF8sHk
+F3lL98Pj90o	youtube		/wayfinder: Nothing is too big to plan anymore	https://www.youtube.com/watch?v=F3lL98Pj90o
+251hsWgoTPM	youtube		LIVE: The /wayfinder Demo	https://www.youtube.com/watch?v=251hsWgoTPM
+6BB6exR8Zd8	youtube		I stopped using /grill-me for coding. Here’s what I use instead:	https://www.youtube.com/watch?v=6BB6exR8Zd8
+UzMNBN6xLLA	youtube		9 Things People Get Wrong With My /grill-* skills	https://www.youtube.com/watch?v=UzMNBN6xLLA
+dtAJ2dOd3ko	youtube		/handoff is my new favourite skill	https://www.youtube.com/watch?v=dtAJ2dOd3ko
+E5-QK3CDVQM	youtube		I Open-Sourced My Own AFK Software Factory	https://www.youtube.com/watch?v=E5-QK3CDVQM
+BsJGo1wFTvQ	youtube		New Skills! v1.3 brings /pr, /implement-spec, and /retro	https://www.youtube.com/watch?v=BsJGo1wFTvQ
+A8mokin_YOs	youtube		New Skills! v1.1 brings /wayfinder, /research, /implement, /to-spec, /to-tickets	https://www.youtube.com/watch?v=A8mokin_YOs
+gaDdrDdczO4	youtube		New Skills! v1.2 brings /wait-what, /writing-for-agents, and fixes /grill-me	https://www.youtube.com/watch?v=gaDdrDdczO4
+DNqsMXH6Eog	youtube		New Skills! /handoff, /prototype, /review and /writing-* | Skills Changelog	https://www.youtube.com/watch?v=DNqsMXH6Eog
+EJyuu6zlQCg	youtube		5 Claude Code skills I use every single day	https://www.youtube.com/watch?v=EJyuu6zlQCg
+hWe-j78vNpc	youtube		The Home Repo: The effortless multi-repo agent setup	https://www.youtube.com/watch?v=hWe-j78vNpc
+n0VhIVtviC0	youtube		Don't waste time on specs: /prototype instead	https://www.youtube.com/watch?v=n0VhIVtviC0
+3MP8D-mdheA	youtube		How To De-Slop A Codebase Ruined By AI (with one skill)	https://www.youtube.com/watch?v=3MP8D-mdheA
+https://www.aihero.dev/5-agent-skills-i-use-every-day	article		5 Agent Skills I Use Every Day	https://www.aihero.dev/5-agent-skills-i-use-every-day
+https://www.aihero.dev/my-grill-me-skill-has-gone-viral	article		My 'Grill Me' Skill Went Viral	https://www.aihero.dev/my-grill-me-skill-has-gone-viral
+https://www.aihero.dev/things-people-get-wrong-with-grill-me-and-grill-with-docs	article		9 Things People Get Wrong With /grill-me and /grill-with-docs	https://www.aihero.dev/things-people-get-wrong-with-grill-me-and-grill-with-docs
+https://www.aihero.dev/grill-with-docs	article		grill-with-docs: Align Before You Build	https://www.aihero.dev/grill-with-docs
+https://www.aihero.dev/skills-wayfinder	article		The /wayfinder Skill	https://www.aihero.dev/skills-wayfinder
+https://latent.space/p/wayfinder-skill/	article	2026-08-20	The /wayfinder Skill: Navigating the Fog of War of Planning (Latent Space)	https://latent.space/p/wayfinder-skill/
+https://www.aihero.dev/my-7-phases-of-ai-development	article		My 7 Phases Of AI Development	https://www.aihero.dev/my-7-phases-of-ai-development
+https://www.aihero.dev/ways-ai-coding-has-rewired-my-brain	article		9 Ways AI Coding Has Rewired My Brain	https://www.aihero.dev/ways-ai-coding-has-rewired-my-brain
+https://www.aihero.dev/how-to-make-codebases-ai-agents-love	article		How To Make Codebases AI Agents Love	https://www.aihero.dev/how-to-make-codebases-ai-agents-love
+https://www.aihero.dev/the-home-repo-pattern	article		The Home Repo Pattern	https://www.aihero.dev/the-home-repo-pattern
+https://www.aihero.dev/how-to-kill-the-bloat-in-claude-codes-system-prompt	article		How To Kill The Bloat In Claude Code's System Prompt	https://www.aihero.dev/how-to-kill-the-bloat-in-claude-codes-system-prompt
+https://www.aihero.dev/never-run-claude-init	article		Never Run Claude /init	https://www.aihero.dev/never-run-claude-init
+https://www.aihero.dev/a-complete-guide-to-agents-md	article		A Complete Guide To AGENTS.md	https://www.aihero.dev/a-complete-guide-to-agents-md
+https://www.aihero.dev/my-agents-md-file-for-building-plans-you-actually-read	article		My AGENTS.md file for building plans you actually read	https://www.aihero.dev/my-agents-md-file-for-building-plans-you-actually-read
+https://www.aihero.dev/this-hook-stops-claude-code-running-dangerous-git-commands	article		This Hook Stops Claude Code Running Dangerous Git Commands	https://www.aihero.dev/this-hook-stops-claude-code-running-dangerous-git-commands
+MzWIIlx0Gpc	youtube		Burn through the backlog from hell with /triage	https://www.youtube.com/watch?v=MzWIIlx0Gpc
+s5T5oQJcJ6U	youtube		Learn anything with the /teach skill	https://www.youtube.com/watch?v=s5T5oQJcJ6U
+kZ-zzHVUrO4	youtube		How I use Claude Code for real engineering	https://www.youtube.com/watch?v=kZ-zzHVUrO4
+hX7yG1KVYhI	youtube		Building a REAL feature with Claude Code: every step explained	https://www.youtube.com/watch?v=hX7yG1KVYhI
+K-mA3MZ_EzU	youtube		LIVE: Watch me build a brand-new project from scratch	https://www.youtube.com/watch?v=K-mA3MZ_EzU
+Ah9p7v7nJWg	youtube		The 7 phases of AI-driven development	https://www.youtube.com/watch?v=Ah9p7v7nJWg
+uC44zFz7JSM	youtube		Your codebase is NOT ready for AI (here's how to fix it)	https://www.youtube.com/watch?v=uC44zFz7JSM
+_IK18goX4X8	youtube		Ship working code while you sleep with the Ralph Wiggum technique	https://www.youtube.com/watch?v=_IK18goX4X8
+yv8VZpov8bk	youtube		I'm using claude --worktree for everything now	https://www.youtube.com/watch?v=yv8VZpov8bk
+hYZdIwFIy-c	youtube		Red Green Refactor is OP With Claude Code	https://www.youtube.com/watch?v=hYZdIwFIy-c
+WNx-s-RxVxk	youtube		I was an AI skeptic. Then I tried plan mode	https://www.youtube.com/watch?v=WNx-s-RxVxk
+9VNG0h4pLh0	youtube		Never Trust An LLM	https://www.youtube.com/watch?v=9VNG0h4pLh0
+3CSi8QAoN-s	youtube		How to actually force Claude Code to use the right CLI (don't use CLAUDE.md)	https://www.youtube.com/watch?v=3CSi8QAoN-s
+9tmsq-Gvx6g	youtube		Never Run claude /init	https://www.youtube.com/watch?v=9tmsq-Gvx6g
+llwTBpPqo9A	youtube		Claude Code tried to improve /init... Is it any better?	https://www.youtube.com/watch?v=llwTBpPqo9A
+pSritFeoYFo	youtube		Frontend is HARDER for AI than backend (here's how to fix it)	https://www.youtube.com/watch?v=pSritFeoYFo
+mh5XZ-L5SFQ	youtube		Can Cursor's HARDCORE Review Skill Stop The Slop?	https://www.youtube.com/watch?v=mh5XZ-L5SFQ
+-uW5-TaVXu4	youtube		Most devs don’t understand how context windows work	https://www.youtube.com/watch?v=-uW5-TaVXu4
+nKSk_TiR8YA	youtube		Most devs don't understand how LLM tokens work	https://www.youtube.com/watch?v=nKSk_TiR8YA
+AtYtuVTZCQU	youtube		Most devs don't understand what agents are	https://www.youtube.com/watch?v=AtYtuVTZCQU
+lNOQaakmyDU	youtube		Anthropic's "dedicated monthly credit" is actually a huge cut	https://www.youtube.com/watch?v=lNOQaakmyDU
+MN9dGgmLyso	youtube		LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX	https://www.youtube.com/watch?v=MN9dGgmLyso
+zcLPGC-tvgk	youtube		LIVE: Uncle Bob on Software Fundamentals in the Age of AI	https://www.youtube.com/watch?v=zcLPGC-tvgk
+ZBTegd8DUZM	youtube		LIVE: Writing code that doesn't suck with the creators of Pi	https://www.youtube.com/watch?v=ZBTegd8DUZM
+NKu3T9FUjmU	youtube		LIVE: Chat with AI Coding Wizard Dex Horthy	https://www.youtube.com/watch?v=NKu3T9FUjmU
+FRogt98OF80	youtube		Build An MCP Server In 5 Prompts // Vibe Coding That Doesn't Suck	https://www.youtube.com/watch?v=FRogt98OF80
+MC2BwMGFRx4	youtube		Get Started With The Model Context Protocol // 2-Minute Tutorial	https://www.youtube.com/watch?v=MC2BwMGFRx4
+mojZpktAiYQ	youtube		A Complete Guide To Vercel’s AI SDK // The ESSENTIAL Tool For Shipping AI Apps	https://www.youtube.com/watch?v=mojZpktAiYQ
+YCrj0E_P6ls	youtube		AI SDK 6 is SWEET	https://www.youtube.com/watch?v=YCrj0E_P6ls
+jWwsvoSf5UI	youtube		LIVE: I've joined the AI revolution	https://www.youtube.com/watch?v=jWwsvoSf5UI
+NrEW7F2WCNA	youtube		LIVE: Anders Hejlsberg on TypeScript’s Go Port	https://www.youtube.com/watch?v=NrEW7F2WCNA
+https://www.youtube.com/watch?v=4DhcSPkEbwI	podcast	2026-09-17	AI Skills with Matt Pocock (Pragmatic Engineer YT)	https://www.youtube.com/watch?v=4DhcSPkEbwI
+https://podcasts.apple.com/us/podcast/755-lauren-matt-pocock-%E5%A6%82%E4%BD%95%E6%8A%8A-2000-%E4%B8%AApr%E4%B8%8A%E5%88%B0%E7%94%9F%E4%BA%A7%E7%8E%AF%E5%A2%83/id1850900599?i=1000793507690	podcast	2026-10-06	#755 Lauren & Matt Pocock: shipping 2000 PRs to production (Chinese-language, 跨国串门儿计划)	https://podcasts.apple.com/us/podcast/755-lauren-matt-pocock-%E5%A6%82%E4%BD%95%E6%8A%8A-2000-%E4%B8%AApr%E4%B8%8A%E5%88%B0%E7%94%9F%E4%BA%A7%E7%8E%AF%E5%A2%83/id1850900599?i=1000793507690
+https://podcasts.apple.com/us/podcast/730-matt-pocock-ai%E6%97%B6%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%9F%BA%E6%9C%AC%E5%8A%9F%E6%9B%B4%E9%87%8D%E8%A6%81/id1850900599?i=1000790763179	podcast	2026-09-20	#730 Matt Pocock: software fundamentals matter more in AI era (Chinese-language, 跨国串门儿计划)	https://podcasts.apple.com/us/podcast/730-matt-pocock-ai%E6%97%B6%E4%BB%A3%E8%BD%AF%E4%BB%B6%E5%9F%BA%E6%9C%AC%E5%8A%9F%E6%9B%B4%E9%87%8D%E8%A6%81/id1850900599?i=1000790763179
+https://open.spotify.com/episode/6d0n2JXHwNRPOn69Q5IIkF	podcast		Matt Pocock | The future of developer content (Code && Content)	https://open.spotify.com/episode/6d0n2JXHwNRPOn69Q5IIkF
+https://www.youtube.com/watch?v=rlM_fAKxB3Q	podcast	2026-05-07	Senior Dev: This 'Grill Me' Prompt Is Going Viral Among Top Engineers - Latent Space	https://www.youtube.com/watch?v=rlM_fAKxB3Q
+https://www.youtube.com/watch?v=pWnVTK-3V5U	podcast	2025-05-02	Build an agent with MCP + Mastra ft. Matt Pocock	https://www.youtube.com/watch?v=pWnVTK-3V5U
+https://www.youtube.com/watch?v=3jDj3rYv9zU	podcast	2026-10-02	Matt Pocock: AI Engineering Is a New Way of Building Software (Concise)	https://www.youtube.com/watch?v=3jDj3rYv9zU
+https://www.youtube.com/watch?v=T1IuWKGZpd8	podcast	2024-12-10	Is TypeScript meant to disappear? ft Matt Pocock (OfferZen Origins)	https://www.youtube.com/watch?v=T1IuWKGZpd8
+https://app.daily.dev/posts/full-workshop-ai-coding-for-real-engineers---matt-pocock-ai-hero-5psxtf1hr	talk		[FULL WORKSHOP] AI Coding For Real Engineers - Matt Pocock (daily.dev link, from search)	https://app.daily.dev/posts/full-workshop-ai-coding-for-real-engineers---matt-pocock-ai-hero-5psxtf1hr
+https://www.aihero.dev/how-to-use-claude-code-hooks-to-enforce-the-right-cli	article		How To Use Claude Code Hooks To Enforce The Right CLI	https://www.aihero.dev/how-to-use-claude-code-hooks-to-enforce-the-right-cli
+https://www.aihero.dev/creating-the-perfect-claude-code-status-line	article		Creating The Perfect Claude Code Status Line	https://www.aihero.dev/creating-the-perfect-claude-code-status-line
+https://www.aihero.dev/plan-mode-introduction	article		An Introduction To Plan Mode	https://www.aihero.dev/plan-mode-introduction
+https://www.aihero.dev/getting-started-with-ralph	article		Getting Started With Ralph	https://www.aihero.dev/getting-started-with-ralph
+https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum	article		11 Tips For AI Coding With Ralph Wiggum	https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum
+https://www.aihero.dev/heres-how-to-stream-claude-code-with-afk-ralph	article		Here's How To Stream Claude Code With AFK Ralph	https://www.aihero.dev/heres-how-to-stream-claude-code-with-afk-ralph
+https://www.aihero.dev/why-the-anthropic-ralph-plugin-sucks	article		Why the Anthropic Ralph plugin sucks (use a bash loop instead)	https://www.aihero.dev/why-the-anthropic-ralph-plugin-sucks
+https://www.aihero.dev/tracer-bullets	article		Tracer Bullets: Keeping AI Slop Under Control	https://www.aihero.dev/tracer-bullets
+https://www.aihero.dev/real-world-feature-build-with-claude-code	article		Real-world feature build with Claude Code: every step explained	https://www.aihero.dev/real-world-feature-build-with-claude-code
+https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n	article		Watch me ship a 21,000-line feature with mattpocock/skills	https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n
+https://www.aihero.dev/armin-ronacher-and-mario-zechner-on-coding-with-agents~fn8vd	article		Armin Ronacher and Mario Zechner on Coding With Agents	https://www.aihero.dev/armin-ronacher-and-mario-zechner-on-coding-with-agents~fn8vd
+https://www.aihero.dev/burn-through-your-backlog-with-my-triage-skill	article		triage: Turn Backlog Mess Into Agent-Ready Work	https://www.aihero.dev/burn-through-your-backlog-with-my-triage-skill
+https://www.aihero.dev/learn-anything-with-my-teach-skill	article		Learn Anything With My /teach Skill	https://www.aihero.dev/learn-anything-with-my-teach-skill
+https://www.aihero.dev/essential-ai-coding-feedback-loops-for-type-script-projects	article		Essential AI Coding Feedback Loops For TypeScript Projects	https://www.aihero.dev/essential-ai-coding-feedback-loops-for-type-script-projects
+https://www.aihero.dev/skills-grill-me	article		The /grill-me Skill	https://www.aihero.dev/skills-grill-me
+https://www.aihero.dev/skills-tdd	article		The /tdd Skill	https://www.aihero.dev/skills-tdd
+https://www.aihero.dev/skills-writing-for-agents	article		The /writing-for-agents Skill	https://www.aihero.dev/skills-writing-for-agents
+https://www.aihero.dev/skills-changelog-v13-implement-spec-pr-retro-and-glossary-md	article		v1.3: /implement-spec, /pr, /retro, and GLOSSARY.md	https://www.aihero.dev/skills-changelog-v13-implement-spec-pr-retro-and-glossary-md
+https://www.aihero.dev/skills/skills-changelog-v1-announcement	article		v1: 63% Token Reduction, /ask-matt, /writing-great-skills	https://www.aihero.dev/skills/skills-changelog-v1-announcement
+https://www.aihero.dev/ai-coding-dictionary	article		AI Coding Dictionary	https://www.aihero.dev/ai-coding-dictionary
+https://www.aihero.dev/sandcastle	article		Sandcastle	https://www.aihero.dev/sandcastle
+https://www.aihero.dev/skills	article		AI Skills for Real Engineers (docs hub)	https://www.aihero.dev/skills
+https://www.aihero.dev/skills-post	article		AI Skills for Real Engineers overview	https://www.aihero.dev/skills-post
+https://www.aihero.dev/workshops/ai-coding-crash-course	article		AI Coding Crash Course	https://www.aihero.dev/workshops/ai-coding-crash-course
+https://x.com/mattpocockuk/status/2107376343537385946	x	2026-10-06	Specialize my skills to your work: extend /grill-me (security, product design, /show-me)	https://x.com/mattpocockuk/status/2107376343537385946
+https://x.com/mattpocockuk/status/2021232187152936962	x	2026-02-10	Hooks to block dangerous git commands, packaged as a skill (for Ralph in docker sandbox)	https://x.com/mattpocockuk/status/2021232187152936962
+https://x.com/mattpocockuk/status/2024876519814799851	x	2026-02-20	Announcing Claude Code course built on software fundamentals	https://x.com/mattpocockuk/status/2024876519814799851
+https://x.com/mattpocockuk/status/2082028549125624164	x	2026-07-28	Skills now a Claude Code plugin: claude plugins install mattpocock-skills	https://x.com/mattpocockuk/status/2082028549125624164
